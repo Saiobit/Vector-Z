@@ -1,0 +1,9 @@
+{
+  "name": "VectorStudio Offline",
+  "short_name": "VectorStudio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "icons": []
+}
